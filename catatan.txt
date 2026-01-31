@@ -1,3 +1,7 @@
 Ini adalah file catatan 
 Ini adalah perubahan versi kedua 
 Perubahan dilakukan dari hasil clone 
+
+Ini adalah perubahan pada branch fitur-catatan.
+Digunakan untuk latihan branching Git.
+
